@@ -3,8 +3,8 @@
   "v2_zip_sha256": "07da13751ca2ae17131a68cd465286ae9ad2dec870cb4db7082562941ba72460",
   "schema_sha256": "7045d2a177f214f1a599a371a3f617ef63122d9bb8f38b782c264872c9cec331",
   "action_sha256": "0bbbb6ee671ca8c9f8e0b8348bea7932de7960148dd962674253aa3948ab6874",
-  "preview_sha256": "bd6c974bd6444b2c470de6612c29cb3cf07619022b1c98dc45dcaa0cd3707cf5",
-  "preview_bytes": 340328,
+  "preview_sha256": "c990a05b92b24054a11db4ee9e87cb47b6d7082d7e35824f95770a68d8ddeb11",
+  "preview_bytes": 340440,
   "schema_case_count": 76,
   "v2_type_acceptance_divergences": [
     "label-array",
@@ -53,5 +53,19 @@
     "nonzeroSpan0049Rejected": true
   },
   "default_svg_and_action_exact": true,
-  "actual_browser_layout_not_claimed": true
+  "actual_browser_layout_not_claimed": true,
+  "neck_seat_underlap": {
+    "shipped_action_bytes_unchanged": true,
+    "native_raster_phases": 256,
+    "native_bare_peak_enclosed_gap_px_before": 35,
+    "native_bare_peak_enclosed_gap_px_after": 0,
+    "native_new_outer_silhouette_px": 0,
+    "native_removed_opaque_px": 0,
+    "triple_scale_raster_phases": 128,
+    "triple_scale_bare_peak_enclosed_gap_px_before": 296,
+    "triple_scale_bare_peak_enclosed_gap_px_after": 0,
+    "triple_scale_new_outer_silhouette_px": 0,
+    "triple_scale_removed_opaque_px": 0,
+    "motion_evaluator": "unchanged shipped JavaScript; exact fractional playback poses rendered outside the browser"
+  }
 }
