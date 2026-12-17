@@ -33,3 +33,11 @@ Editable SVG animation clips for Kadamtala.
 [Download and inspect the editable WALK START clip](clips/walk-start/) · [Five-review record](clips/walk-start/REVIEW-RECORD.md)
 
 69 layered SVG poses sampled at 30 Hz. The character starts from rest and steps forward. The SVGs stay in place; the timing file carries the forward movement shown in the preview.
+
+## ONE-KNEE CROUCHED IDLE · right-facing
+
+![Transparent one-knee idle loop](clips/one-knee-idle/One-knee.gif)
+
+[Download and inspect the editable ONE-KNEE IDLE clip](clips/one-knee-idle/) · [Five-review record](clips/one-knee-idle/REVIEW-RECORD.md)
+
+294 layered SVG poses sampled at 30 Hz. The transparent preview loops in 9.77 seconds using 293 displayed frames; the final editable pose is its seam witness.
