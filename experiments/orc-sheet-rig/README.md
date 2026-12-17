@@ -1,5 +1,7 @@
 # Orc: editable SVG walk study
 
+**Latest draft:** [Modular matte wardrobe and editable SVGs](modular/). Download the new offline player to change hair or clothes while the same walk plays. The GIF below is from the original study, not a wardrobe preview.
+
 This experimental rig is separate from the Archer animation library. It is one right-facing, in-place walk, not a pixel-identical reconstruction or a production character rig.
 
 ![Orc SVG walk preview](orc-walk.gif)

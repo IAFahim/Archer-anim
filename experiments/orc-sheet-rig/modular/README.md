@@ -1,0 +1,8 @@
+# Orc modular wardrobe
+Open index.html locally. The walk and controls are the same 32-key interpolated rig. Keep it playing while changing the independently replaceable haircut, cloak, shirt, and lower wear. Bald, no cloak, no shirt, and a modest neutral underlayer are supported. Day/Night changes the backdrop only. The neutral default uses solid, unlit native fills across clothing, exposed skin, boots, wraps, and the sword. Edge ink, seams, material boundaries, tusks, nails and eyes are intentional artwork, not directional shade.
+
+- wardrobe/ contains independently editable flat SVG pieces for every style. Numbered or directional variants share the same body transforms, not a second skeleton.
+- parts/ holds the stock anatomical parts, with complete new exposed torso/scalp. Limb, foot and sword silhouettes, anchors and timing are unchanged. Geometry is retained in the editable outline group; the foreground matte materials and small details are scoped to the original interior silhouette. No sheet or raster pixels are packaged.
+- wardrobe-map.json records the layer-to-body socket, SVG checksums, and choices. pivots.json preserves the original joint bindings. orc-wardrobe.svg is the full editable contact pose with all outfit options in the document.
+- To preview edited art, choose a wardrobe SVG in the file picker. Only local plain vector paths are imported; the anatomy master with the enclosed facial mask is intended to be edited in the assembled SVG rather than imported through the plain-path picker.
+- The underlying shoe geometry is the original study; only paint is remapped. This is not a ground-contact revision. No runtime Web access, audio, or FBX dependency.
