@@ -4,9 +4,9 @@ from tempfile import NamedTemporaryFile
 import os
 
 root = Path(__file__).resolve().parent
-output = root / "LAND-R22.tar.xz"
-expected = "c406e0af9111bf3afe327dde56726ce219141e2431849528b205d9b69a22182f"
-total = 11095640
+output = root / "LAND-R22-Replant.tar.xz"
+expected = "02fcb4529f0f263a71f9d003abab6af703ff838a82fb9404843231984e6776ee"
+total = 11128448
 parts = [root / "parts" / f"land.part-{i:03}" for i in range(16)]
 if output.exists():
     h = sha256()
