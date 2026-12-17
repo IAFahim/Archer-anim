@@ -5,9 +5,9 @@ import argparse
 import os
 
 root = Path(__file__).resolve().parent
-output = root / "Walk-start-R22.tar.xz"
-expected = "09676004fab3a86b6f197fff9c418314685d5706dd81af3b91fafaa09e2330d7"
-size = 9067564
+output = root / "Walk-start-V5.tar.xz"
+expected = "6f46d95c7d1a25530928546cad0ac8c398d3b52a22e2ed09a2ca9837dc7f503b"
+size = 13487900
 parts = (
     ("parts/walk-start.part-000", 720000),
     ("parts/walk-start.part-001", 720000),
@@ -21,7 +21,13 @@ parts = (
     ("parts/walk-start.part-009", 720000),
     ("parts/walk-start.part-010", 720000),
     ("parts/walk-start.part-011", 720000),
-    ("parts/walk-start.part-012", 427564),
+    ("parts/walk-start.part-012", 720000),
+    ("parts/walk-start.part-013", 720000),
+    ("parts/walk-start.part-014", 720000),
+    ("parts/walk-start.part-015", 720000),
+    ("parts/walk-start.part-016", 720000),
+    ("parts/walk-start.part-017", 720000),
+    ("parts/walk-start.part-018", 527900),
 )
 
 def digest(stream):
