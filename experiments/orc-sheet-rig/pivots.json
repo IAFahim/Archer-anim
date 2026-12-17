@@ -1,0 +1,270 @@
+{
+  "parts": [
+    {
+      "id": "far-upper",
+      "parent": "torso",
+      "definition": "art-far-upper",
+      "pivot_name": "shoulderF",
+      "pivot_xy": [
+        166.0,
+        194.0
+      ],
+      "attachment_name": "elbowF",
+      "attachment_xy": [
+        178.0,
+        245.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/far-upper.svg",
+      "sha256": "fa34384cba81cfd2fe537e966293159d14aacc92b7a0a875a6ba9416178079f0"
+    },
+    {
+      "id": "far-lower-hand",
+      "parent": "far-upper",
+      "definition": "art-far-lower-hand",
+      "pivot_name": "elbowF",
+      "pivot_xy": [
+        178.0,
+        245.0
+      ],
+      "attachment_name": "wristF",
+      "attachment_xy": [
+        174.0,
+        293.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/far-lower-hand.svg",
+      "sha256": "e29f442a151f2e6bd265f17e66d6daec07b7aaf45fe9d407a1d8bbfbe7a852a3"
+    },
+    {
+      "id": "far-thigh",
+      "parent": "torso",
+      "definition": "art-far-thigh",
+      "pivot_name": "hipF",
+      "pivot_xy": [
+        122.0,
+        318.0
+      ],
+      "attachment_name": "kneeF",
+      "attachment_xy": [
+        98.0,
+        369.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/far-thigh.svg",
+      "sha256": "f6327a0614ce5e48bc074bf7d4137b2b3be7dbfc3fd1ccacece8003c96b5d315"
+    },
+    {
+      "id": "far-shin",
+      "parent": "far-thigh",
+      "definition": "art-far-shin",
+      "pivot_name": "kneeF",
+      "pivot_xy": [
+        98.0,
+        369.0
+      ],
+      "attachment_name": "ankleF",
+      "attachment_xy": [
+        55.0,
+        422.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/far-shin.svg",
+      "sha256": "86776ce84b0a598f862a0289ab33179e5ccbdabb096dadc048c520b9d8907133"
+    },
+    {
+      "id": "far-boot",
+      "parent": "far-shin",
+      "definition": "art-far-boot",
+      "pivot_name": "ankleF",
+      "pivot_xy": [
+        55.0,
+        422.0
+      ],
+      "attachment_name": "toeF",
+      "attachment_xy": [
+        82.0,
+        447.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/far-boot.svg",
+      "sha256": "089b9d38fdd8cf0158029a9d7ccc78058711441805b6a86c2c48e70cddc95891"
+    },
+    {
+      "id": "torso",
+      "parent": null,
+      "definition": "art-torso",
+      "pivot_name": "hipN",
+      "pivot_xy": [
+        144.0,
+        316.0
+      ],
+      "attachment_name": "shoulderN",
+      "attachment_xy": [
+        92.0,
+        169.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/torso.svg",
+      "sha256": "2a101bcd64c22b770d621f77759c9931cecf9981d7e0f4c3c49bdb3baeb799ad"
+    },
+    {
+      "id": "head",
+      "parent": "torso",
+      "definition": "art-head",
+      "pivot_name": "head",
+      "pivot_xy": [
+        157.0,
+        158.0
+      ],
+      "attachment_name": null,
+      "attachment_xy": null,
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/head.svg",
+      "sha256": "9581d23167ee1ba14003031d1ed87d153134c0915f0be703846e22f35911f00b"
+    },
+    {
+      "id": "near-thigh",
+      "parent": "torso",
+      "definition": "art-near-thigh",
+      "pivot_name": "hipN",
+      "pivot_xy": [
+        144.0,
+        316.0
+      ],
+      "attachment_name": "kneeN",
+      "attachment_xy": [
+        168.0,
+        363.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/near-thigh.svg",
+      "sha256": "75508225994092ddc157e115f1abef1e5c64636fe62cc2c172ab66823fc581d1"
+    },
+    {
+      "id": "near-shin",
+      "parent": "near-thigh",
+      "definition": "art-near-shin",
+      "pivot_name": "kneeN",
+      "pivot_xy": [
+        168.0,
+        363.0
+      ],
+      "attachment_name": "ankleN",
+      "attachment_xy": [
+        181.0,
+        419.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/near-shin.svg",
+      "sha256": "3dcf6fc91badea6e0cfe79edc3ccc0091c3e99b8ec123df40b4f40fcb792a90d"
+    },
+    {
+      "id": "near-boot",
+      "parent": "near-shin",
+      "definition": "art-near-boot",
+      "pivot_name": "ankleN",
+      "pivot_xy": [
+        181.0,
+        419.0
+      ],
+      "attachment_name": "toeN",
+      "attachment_xy": [
+        224.0,
+        423.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/near-boot.svg",
+      "sha256": "ed769487cf3de9d47f266d926d8c1306ba81098021d443932bb7156d5694bd70"
+    },
+    {
+      "id": "near-upper",
+      "parent": "torso",
+      "definition": "art-near-upper",
+      "pivot_name": "shoulderN",
+      "pivot_xy": [
+        92.0,
+        169.0
+      ],
+      "attachment_name": "elbowN",
+      "attachment_xy": [
+        56.0,
+        226.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/near-upper.svg",
+      "sha256": "ec274044ec2c939d730bfea40d43f9f69bd3ad7103d83edfdb53079be431f49e"
+    },
+    {
+      "id": "near-lower",
+      "parent": "near-upper",
+      "definition": "art-near-lower",
+      "pivot_name": "elbowN",
+      "pivot_xy": [
+        56.0,
+        226.0
+      ],
+      "attachment_name": "wristN",
+      "attachment_xy": [
+        72.0,
+        288.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/near-lower.svg",
+      "sha256": "25519d082a44c6ca5e30e63fc8f9fdd8855580ae541a42edac1438b9f1e96cab"
+    },
+    {
+      "id": "prop-sword",
+      "parent": "near-hand",
+      "definition": "art-prop-sword",
+      "pivot_name": "wristN",
+      "pivot_xy": [
+        72.0,
+        288.0
+      ],
+      "attachment_name": "gripN",
+      "attachment_xy": [
+        88.0,
+        310.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/prop-sword.svg",
+      "sha256": "24efd3aab1188ab5ddb27079a1adebd62bdb9b00cce0f8aa1c3d56a101165da4"
+    },
+    {
+      "id": "near-hand",
+      "parent": "near-lower",
+      "definition": "art-near-hand",
+      "pivot_name": "wristN",
+      "pivot_xy": [
+        72.0,
+        288.0
+      ],
+      "attachment_name": "gripN",
+      "attachment_xy": [
+        88.0,
+        310.0
+      ],
+      "coordinate_system": "canonical local art pixels in the master viewBox -12 58 280 412",
+      "file": "parts/near-hand.svg",
+      "sha256": "29b5e21def7d47413900a7de378b04c698ad93a7529bb01aca341e9d68baa088"
+    }
+  ],
+  "guide_pivots": {
+    "scapulaN": {
+      "part": "torso",
+      "xy": [
+        89,
+        167
+      ]
+    },
+    "scapulaF": {
+      "part": "torso",
+      "xy": [
+        161,
+        187
+      ]
+    }
+  },
+  "native_pose_clock_ms": 1060
+}
