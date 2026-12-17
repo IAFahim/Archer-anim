@@ -17,3 +17,11 @@ Editable SVG animation clips for Kadamtala.
 [Download and inspect the editable LAND TO CROUCH clip](clips/land-to-crouch/) · [Five-review record](clips/land-to-crouch/REVIEW-RECORD.md)
 
 90 layered SVG frames, sampled at 30 Hz, in the default outfit. This separate clip settles into a low crouch and holds the final pose.
+
+## KNEEL TO STAND · right-facing
+
+![Transparent one-shot kneel-to-stand preview](clips/kneel-to-stand/Kneel-to-stand.gif)
+
+[Download and inspect the editable KNEEL TO STAND clip](clips/kneel-to-stand/) · [Five-review record](clips/kneel-to-stand/REVIEW-RECORD.md)
+
+103 layered SVG poses sampled at 30 Hz. The character rises from both knees, planting one foot and then the other.
