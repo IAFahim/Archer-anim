@@ -5,28 +5,12 @@ import argparse
 import os
 
 root = Path(__file__).resolve().parent
-output = root / "Kneel-to-stand-R22.tar.xz"
-expected = "fee14ec255abf6107a3cd4f85173f431507e8aac3b6863106fd529ce6d72842c"
-size = 12897704
-parts = (
-    ("parts/kneel-to-stand.part-000", 720000),
-    ("parts/kneel-to-stand.part-001", 720000),
-    ("parts/kneel-to-stand.part-002", 720000),
-    ("parts/kneel-to-stand.part-003", 720000),
-    ("parts/kneel-to-stand.part-004", 720000),
-    ("parts/kneel-to-stand.part-005", 720000),
-    ("parts/kneel-to-stand.part-006", 720000),
-    ("parts/kneel-to-stand.part-007", 720000),
-    ("parts/kneel-to-stand.part-008", 720000),
-    ("parts/kneel-to-stand.part-009", 720000),
-    ("parts/kneel-to-stand.part-010", 720000),
-    ("parts/kneel-to-stand.part-011", 720000),
-    ("parts/kneel-to-stand.part-012", 720000),
-    ("parts/kneel-to-stand.part-013", 720000),
-    ("parts/kneel-to-stand.part-014", 720000),
-    ("parts/kneel-to-stand.part-015", 720000),
-    ("parts/kneel-to-stand.part-016", 720000),
-    ("parts/kneel-to-stand.part-017", 657704),
+output = root / "Kneel-to-stand-V7.tar.xz"
+expected = "b5de49626bb9e5fddb856604bec2014a1a545766ef4315eef18268da8ac3376f"
+size = 17580828
+parts = tuple(
+    (f"parts/kneel-to-stand.part-{i:03d}", min(720_000, size - i * 720_000))
+    for i in range((size + 719_999) // 720_000)
 )
 
 def digest(stream):
