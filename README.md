@@ -25,3 +25,11 @@ Editable SVG animation clips for Kadamtala.
 [Download and inspect the editable KNEEL TO STAND clip](clips/kneel-to-stand/) · [Five-review record](clips/kneel-to-stand/REVIEW-RECORD.md)
 
 103 layered SVG poses sampled at 30 Hz. The character rises from both knees, planting one foot and then the other.
+
+## WALK START · right-facing
+
+![Transparent one-shot walk-start preview](clips/walk-start/Walk-start.gif)
+
+[Download and inspect the editable WALK START clip](clips/walk-start/) · [Five-review record](clips/walk-start/REVIEW-RECORD.md)
+
+69 layered SVG poses sampled at 30 Hz. The character starts from rest and steps forward. The SVGs stay in place; the timing file carries the forward movement shown in the preview.
