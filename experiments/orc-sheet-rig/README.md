@@ -9,4 +9,4 @@ This experimental rig is separate from the Archer animation library. It is one r
 - [Offline interactive preview](index.html): download, then open locally to play or scrub the 32 poses. Toggle the prop or pivots, or load an edited part for preview.
 - [Assembled contact pose](orc-rig.svg): the complete editable SVG in one file. The loop above is 32 frames and 1.06 seconds.
 
-The labeled joints interpolate between poses. Each piece follows its attachment points and retains thickness perpendicular to its bone. The source sheet is not included. Its pose order and timing were inferred; crossing-foot silhouettes are still approximate. No FBX or audio is used.
+The offline player evaluates the labeled joints between keys at the display refresh rate. The GIF above is a fixed preview. Each piece follows its attachment points and retains thickness perpendicular to its bone. The source sheet is not included. Its pose order and timing were inferred; crossing-foot silhouettes are still approximate. No FBX or audio is used.
