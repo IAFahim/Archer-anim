@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Orc sampled affine action v1",
+  "description": "One action for the Orc modular rig. Joint binding identity, timing/ordinal consistency, continuous span, cached affine compatibility and transactional import are additional semantic checks in the authoring kit.",
+  "type": "object",
+  "required": [
+    "format",
+    "rig",
+    "id",
+    "label",
+    "loop",
+    "clock",
+    "pinNames",
+    "partNames",
+    "keys"
+  ],
+  "properties": {
+    "format": {
+      "const": "orc.sampled-affine-action.v1"
+    },
+    "rig": {
+      "const": "orc.sheet.modular.v1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]{1,28}(?![\\s\\S])"
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 48
+    },
+    "loop": {
+      "type": "boolean"
+    },
+    "clock": {
+      "type": "object",
+      "required": [
+        "ticksPerSecond",
+        "durationTicks"
+      ],
+      "properties": {
+        "ticksPerSecond": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 120
+        },
+        "durationTicks": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 128
+        }
+      }
+    },
+    "pinNames": {
+      "type": "array",
+      "minItems": 17,
+      "maxItems": 17,
+      "items": {
+        "type": "string"
+      }
+    },
+    "partNames": {
+      "type": "array",
+      "minItems": 14,
+      "maxItems": 14,
+      "items": {
+        "type": "string"
+      }
+    },
+    "keys": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 128,
+      "items": {
+        "type": "object",
+        "required": [
+          "tick",
+          "pins",
+          "affines"
+        ],
+        "properties": {
+          "tick": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 127
+          },
+          "pins": {
+            "type": "array",
+            "minItems": 17,
+            "maxItems": 17,
+            "items": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "number",
+                "minimum": -100000,
+                "maximum": 100000
+              }
+            }
+          },
+          "affines": {
+            "type": "array",
+            "minItems": 14,
+            "maxItems": 14,
+            "items": {
+              "type": "array",
+              "minItems": 6,
+              "maxItems": 6,
+              "items": {
+                "type": "number",
+                "minimum": -100000,
+                "maximum": 100000
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

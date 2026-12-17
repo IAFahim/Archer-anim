@@ -1,0 +1,377 @@
+{
+  "defaults": {
+    "hair": "mane",
+    "cloak": "trail",
+    "shirt": "bare",
+    "lower": "wrap"
+  },
+  "options": {
+    "hair": {
+      "mane": "Travel mane",
+      "crop": "Short crop",
+      "bald": "Bald"
+    },
+    "cloak": {
+      "trail": "Trail cloak",
+      "ash": "Ash shawl",
+      "none": "No cloak"
+    },
+    "shirt": {
+      "bare": "No shirt",
+      "work": "Work shirt",
+      "vest": "Road vest"
+    },
+    "lower": {
+      "wrap": "Trail wrap",
+      "work": "Work trousers",
+      "neutral": "Neutral underlayer"
+    }
+  },
+  "wardrobe_masters": [
+    {
+      "id": "cloak-trail-back",
+      "anatomical_socket": "torso",
+      "socket_xy_canonical": [
+        112,
+        139
+      ],
+      "rig_pivot_xy": [
+        144.0,
+        316.0
+      ],
+      "category": "cloak",
+      "option": "trail",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/cloak-trail-back.svg",
+      "native_svg_sha256": "bab86156c2679bde75534a7ce96ac758e5bfa57196bb9969ad9524f52ee04c42"
+    },
+    {
+      "id": "cloak-trail-collar",
+      "anatomical_socket": "torso",
+      "socket_xy_canonical": [
+        137,
+        157
+      ],
+      "rig_pivot_xy": [
+        144.0,
+        316.0
+      ],
+      "category": "cloak",
+      "option": "trail",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/cloak-trail-collar.svg",
+      "native_svg_sha256": "63590fa760c44d3b7a16ed9d4b00f54a3f74673f21dde044dea3008445146a60"
+    },
+    {
+      "id": "cloak-ash-back",
+      "anatomical_socket": "torso",
+      "socket_xy_canonical": [
+        112,
+        139
+      ],
+      "rig_pivot_xy": [
+        144.0,
+        316.0
+      ],
+      "category": "cloak",
+      "option": "ash",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/cloak-ash-back.svg",
+      "native_svg_sha256": "16263d3a0cf8d54c64f1c38b661e0632a9e756e298ceb2fc97140f36c1204949"
+    },
+    {
+      "id": "cloak-ash-collar",
+      "anatomical_socket": "torso",
+      "socket_xy_canonical": [
+        132,
+        153
+      ],
+      "rig_pivot_xy": [
+        144.0,
+        316.0
+      ],
+      "category": "cloak",
+      "option": "ash",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/cloak-ash-collar.svg",
+      "native_svg_sha256": "ca37470c32dce2389b5408b580ee493a57e12bbe9c6140264b574014e76b3c85"
+    },
+    {
+      "id": "shirt-teal-bodice",
+      "anatomical_socket": "torso",
+      "socket_xy_canonical": [
+        127,
+        169
+      ],
+      "rig_pivot_xy": [
+        144.0,
+        316.0
+      ],
+      "category": "shirt",
+      "option": "work",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/shirt-teal-bodice.svg",
+      "native_svg_sha256": "5ff7263789a6a3dcfe50ee2219da782ac46fd437659ceeb960ebb4fd795a2af3"
+    },
+    {
+      "id": "shirt-teal-near-sleeve",
+      "anatomical_socket": "near-upper",
+      "socket_xy_canonical": [
+        92,
+        169
+      ],
+      "rig_pivot_xy": [
+        92.0,
+        169.0
+      ],
+      "category": "shirt",
+      "option": "work",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/shirt-teal-near-sleeve.svg",
+      "native_svg_sha256": "3b33e56adf2119a37298d183c41179358b686087bfc5ae6620471e3c767445aa"
+    },
+    {
+      "id": "shirt-teal-far-sleeve",
+      "anatomical_socket": "far-upper",
+      "socket_xy_canonical": [
+        166,
+        194
+      ],
+      "rig_pivot_xy": [
+        166.0,
+        194.0
+      ],
+      "category": "shirt",
+      "option": "work",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/shirt-teal-far-sleeve.svg",
+      "native_svg_sha256": "375f9ee36a24c133e4398915d21daaf61b7e47986367f0a0d67df1df174c0e94"
+    },
+    {
+      "id": "shirt-road-vest",
+      "anatomical_socket": "torso",
+      "socket_xy_canonical": [
+        130,
+        171
+      ],
+      "rig_pivot_xy": [
+        144.0,
+        316.0
+      ],
+      "category": "shirt",
+      "option": "vest",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/shirt-road-vest.svg",
+      "native_svg_sha256": "3bf9db07f8d7e99c4f8e908f16eec80ea08adb36c3905c128d1177b3469bc2bb"
+    },
+    {
+      "id": "lower-neutral-waist",
+      "anatomical_socket": "torso",
+      "socket_xy_canonical": [
+        140,
+        298
+      ],
+      "rig_pivot_xy": [
+        144.0,
+        316.0
+      ],
+      "category": "lower",
+      "option": "neutral",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/lower-neutral-waist.svg",
+      "native_svg_sha256": "8445044148e3d4ff5fde87d859bf4b20c4f3411fa6bf151cdbe89c83ba659f49"
+    },
+    {
+      "id": "lower-trail-wrap",
+      "anatomical_socket": "torso",
+      "socket_xy_canonical": [
+        138,
+        297
+      ],
+      "rig_pivot_xy": [
+        144.0,
+        316.0
+      ],
+      "category": "lower",
+      "option": "wrap",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/lower-trail-wrap.svg",
+      "native_svg_sha256": "53191c5277f26b0a26708ee54ea902b468dcb15fa01c435ddc13786c4c4f10c9"
+    },
+    {
+      "id": "lower-work-waist",
+      "anatomical_socket": "torso",
+      "socket_xy_canonical": [
+        138,
+        297
+      ],
+      "rig_pivot_xy": [
+        144.0,
+        316.0
+      ],
+      "category": "lower",
+      "option": "work",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/lower-work-waist.svg",
+      "native_svg_sha256": "aee12914800e50bbe38c523333c77752a5a2dfbd95f1f9d1312b45f57b268279"
+    },
+    {
+      "id": "lower-work-near-thigh",
+      "anatomical_socket": "near-thigh",
+      "socket_xy_canonical": [
+        144,
+        316
+      ],
+      "rig_pivot_xy": [
+        144.0,
+        316.0
+      ],
+      "category": "lower",
+      "option": "work",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/lower-work-near-thigh.svg",
+      "native_svg_sha256": "b268f3d26abdd769c861994f42c33222bd6cdd0417a0ec4898519e72550c93e0"
+    },
+    {
+      "id": "lower-work-far-thigh",
+      "anatomical_socket": "far-thigh",
+      "socket_xy_canonical": [
+        122,
+        318
+      ],
+      "rig_pivot_xy": [
+        122.0,
+        318.0
+      ],
+      "category": "lower",
+      "option": "work",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/lower-work-far-thigh.svg",
+      "native_svg_sha256": "55ae073c7065e60e3e532626a43c75c4c7ec3a79ebbd9eabccf75b8c33ba0ac5"
+    },
+    {
+      "id": "hair-trail-mane",
+      "anatomical_socket": "head",
+      "socket_xy_canonical": [
+        157,
+        106
+      ],
+      "rig_pivot_xy": [
+        157.0,
+        158.0
+      ],
+      "category": "hair",
+      "option": "mane",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/hair-trail-mane.svg",
+      "native_svg_sha256": "2c4a9683c8d88a3dc01895cf96b5e64ec0faef33ab8ce52ffeadad483e627a8e"
+    },
+    {
+      "id": "hair-short-crop",
+      "anatomical_socket": "head",
+      "socket_xy_canonical": [
+        157,
+        106
+      ],
+      "rig_pivot_xy": [
+        157.0,
+        158.0
+      ],
+      "category": "hair",
+      "option": "crop",
+      "bind_method": "reuse parent world affine; no independent timing or additional bone",
+      "file": "wardrobe/hair-short-crop.svg",
+      "native_svg_sha256": "0793004178cdd16738fc8608cbb5d4ab1c35f9a95f1e483556d0e977d7c1b838"
+    }
+  ],
+  "stock_joint_count": 14,
+  "stock_key_count": 32,
+  "frames_per_second": 30,
+  "style_note": "Day/night changes only backdrop; all effective skin, shoe/leather, metal/strap and wardrobe fills are solid unlit colors. Shape-edge ink and localized seam, ear, nail, eye, and bevel marks are intentional.",
+  "layers": {
+    "lower-neutral-waist": "always under optional lower layers",
+    "no-hair": "shows the complete base scalp",
+    "bare": "uses exposed torso",
+    "no-cloak": "hides rear and collar together"
+  },
+  "neutral_material_masters": [
+    {
+      "id": "near-upper",
+      "flat_slot": "skin",
+      "neutral_color": "#94a14a",
+      "unchanged_outline_geometry": true
+    },
+    {
+      "id": "far-upper",
+      "flat_slot": "skin",
+      "neutral_color": "#94a14a",
+      "unchanged_outline_geometry": true
+    },
+    {
+      "id": "near-lower",
+      "flat_slot": "skin",
+      "neutral_color": "#94a14a",
+      "unchanged_outline_geometry": true
+    },
+    {
+      "id": "far-lower-hand",
+      "flat_slot": "skin",
+      "neutral_color": "#94a14a",
+      "unchanged_outline_geometry": true
+    },
+    {
+      "id": "near-hand",
+      "flat_slot": "skin",
+      "neutral_color": "#94a14a",
+      "unchanged_outline_geometry": true
+    },
+    {
+      "id": "near-thigh",
+      "flat_slot": "skin",
+      "neutral_color": "#94a14a",
+      "unchanged_outline_geometry": true
+    },
+    {
+      "id": "far-thigh",
+      "flat_slot": "skin",
+      "neutral_color": "#94a14a",
+      "unchanged_outline_geometry": true
+    },
+    {
+      "id": "head",
+      "flat_slot": "skin",
+      "neutral_color": "#94a14a",
+      "unchanged_outline_geometry": true
+    },
+    {
+      "id": "near-shin",
+      "flat_slot": "matte-boot-leather",
+      "neutral_color": "#855b44",
+      "unchanged_outline_geometry": true
+    },
+    {
+      "id": "far-shin",
+      "flat_slot": "matte-boot-leather",
+      "neutral_color": "#855b44",
+      "unchanged_outline_geometry": true
+    },
+    {
+      "id": "near-boot",
+      "flat_slot": "matte-boot-leather",
+      "neutral_color": "#855b44",
+      "unchanged_outline_geometry": true
+    },
+    {
+      "id": "far-boot",
+      "flat_slot": "matte-boot-leather",
+      "neutral_color": "#855b44",
+      "unchanged_outline_geometry": true
+    },
+    {
+      "id": "prop-sword",
+      "flat_slot": "matte-steel-prop",
+      "neutral_color": "#9ca9a9",
+      "unchanged_outline_geometry": true
+    }
+  ]
+}
