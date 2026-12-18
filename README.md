@@ -58,20 +58,24 @@ Each GIF has comparison images directly below it, with up to 16 matched frames p
 
 ![Transparent one-shot kneel-to-stand preview](clips/kneel-to-stand/Kneel-to-stand.gif)
 
-[![Kneel to stand, frames 000–015: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-000-015.webp)](clips/kneel-to-stand/comparison/Frames-000-015.webp)
+[![Kneel to stand, frames 000–011: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-000-011.webp)](clips/kneel-to-stand/comparison/Frames-000-011.webp)
 
 <details>
-<summary>More comparison frames (016–102)</summary>
+<summary>More comparison frames (012–102)</summary>
 
-[![Kneel to stand, frames 016–031: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-016-031.webp)](clips/kneel-to-stand/comparison/Frames-016-031.webp)
+[![Kneel to stand, frames 012–023: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-012-023.webp)](clips/kneel-to-stand/comparison/Frames-012-023.webp)
 
-[![Kneel to stand, frames 032–047: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-032-047.webp)](clips/kneel-to-stand/comparison/Frames-032-047.webp)
+[![Kneel to stand, frames 024–035: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-024-035.webp)](clips/kneel-to-stand/comparison/Frames-024-035.webp)
 
-[![Kneel to stand, frames 048–063: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-048-063.webp)](clips/kneel-to-stand/comparison/Frames-048-063.webp)
+[![Kneel to stand, frames 036–047: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-036-047.webp)](clips/kneel-to-stand/comparison/Frames-036-047.webp)
 
-[![Kneel to stand, frames 064–079: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-064-079.webp)](clips/kneel-to-stand/comparison/Frames-064-079.webp)
+[![Kneel to stand, frames 048–059: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-048-059.webp)](clips/kneel-to-stand/comparison/Frames-048-059.webp)
 
-[![Kneel to stand, frames 080–095: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-080-095.webp)](clips/kneel-to-stand/comparison/Frames-080-095.webp)
+[![Kneel to stand, frames 060–071: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-060-071.webp)](clips/kneel-to-stand/comparison/Frames-060-071.webp)
+
+[![Kneel to stand, frames 072–083: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-072-083.webp)](clips/kneel-to-stand/comparison/Frames-072-083.webp)
+
+[![Kneel to stand, frames 084–095: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-084-095.webp)](clips/kneel-to-stand/comparison/Frames-084-095.webp)
 
 [![Kneel to stand, frames 096–102: 3D capture above 2D](clips/kneel-to-stand/comparison/Frames-096-102.webp)](clips/kneel-to-stand/comparison/Frames-096-102.webp)
 
