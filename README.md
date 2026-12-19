@@ -8,20 +8,24 @@ Each GIF has comparison images directly below it, with up to 16 matched frames p
 
 ![Transparent one-shot landing preview](clips/land/Land.gif)
 
-[![Land, frames 000–015: 3D capture above 2D](clips/land/comparison/Frames-000-015.webp)](clips/land/comparison/Frames-000-015.webp)
+[![Land V11, frames 000–011: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-000-011.webp)](clips/land/comparison/Frames-000-011.webp)
 
 <details>
-<summary>More comparison frames (016–092)</summary>
+<summary>More comparison frames (012–092)</summary>
 
-[![Land, frames 016–031: 3D capture above 2D](clips/land/comparison/Frames-016-031.webp)](clips/land/comparison/Frames-016-031.webp)
+[![Land V11, frames 012–023: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-012-023.webp)](clips/land/comparison/Frames-012-023.webp)
 
-[![Land, frames 032–047: 3D capture above 2D](clips/land/comparison/Frames-032-047.webp)](clips/land/comparison/Frames-032-047.webp)
+[![Land V11, frames 024–035: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-024-035.webp)](clips/land/comparison/Frames-024-035.webp)
 
-[![Land, frames 048–063: 3D capture above 2D](clips/land/comparison/Frames-048-063.webp)](clips/land/comparison/Frames-048-063.webp)
+[![Land V11, frames 036–047: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-036-047.webp)](clips/land/comparison/Frames-036-047.webp)
 
-[![Land, frames 064–079: 3D capture above 2D](clips/land/comparison/Frames-064-079.webp)](clips/land/comparison/Frames-064-079.webp)
+[![Land V11, frames 048–059: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-048-059.webp)](clips/land/comparison/Frames-048-059.webp)
 
-[![Land, frames 080–092: 3D capture above 2D](clips/land/comparison/Frames-080-092.webp)](clips/land/comparison/Frames-080-092.webp)
+[![Land V11, frames 060–071: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-060-071.webp)](clips/land/comparison/Frames-060-071.webp)
+
+[![Land V11, frames 072–083: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-072-083.webp)](clips/land/comparison/Frames-072-083.webp)
+
+[![Land V11, frames 084–092: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-084-092.webp)](clips/land/comparison/Frames-084-092.webp)
 
 </details>
 
