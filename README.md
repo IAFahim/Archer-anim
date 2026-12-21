@@ -8,30 +8,30 @@ Each GIF has comparison images directly below it, with up to 16 matched frames p
 
 ![Transparent one-shot landing preview](clips/land/Land.gif)
 
-[![Land V11, frames 000–011: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-000-011.webp)](clips/land/comparison/Frames-000-011.webp)
+[![Landing, frames 000–011: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-000-011.webp)](clips/land/comparison/Frames-000-011.webp)
 
 <details>
 <summary>More comparison frames (012–092)</summary>
 
-[![Land V11, frames 012–023: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-012-023.webp)](clips/land/comparison/Frames-012-023.webp)
+[![Landing, frames 012–023: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-012-023.webp)](clips/land/comparison/Frames-012-023.webp)
 
-[![Land V11, frames 024–035: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-024-035.webp)](clips/land/comparison/Frames-024-035.webp)
+[![Landing, frames 024–035: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-024-035.webp)](clips/land/comparison/Frames-024-035.webp)
 
-[![Land V11, frames 036–047: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-036-047.webp)](clips/land/comparison/Frames-036-047.webp)
+[![Landing, frames 036–047: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-036-047.webp)](clips/land/comparison/Frames-036-047.webp)
 
-[![Land V11, frames 048–059: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-048-059.webp)](clips/land/comparison/Frames-048-059.webp)
+[![Landing, frames 048–059: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-048-059.webp)](clips/land/comparison/Frames-048-059.webp)
 
-[![Land V11, frames 060–071: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-060-071.webp)](clips/land/comparison/Frames-060-071.webp)
+[![Landing, frames 060–071: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-060-071.webp)](clips/land/comparison/Frames-060-071.webp)
 
-[![Land V11, frames 072–083: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-072-083.webp)](clips/land/comparison/Frames-072-083.webp)
+[![Landing, frames 072–083: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-072-083.webp)](clips/land/comparison/Frames-072-083.webp)
 
-[![Land V11, frames 084–092: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-084-092.webp)](clips/land/comparison/Frames-084-092.webp)
+[![Landing, frames 084–092: projected 3D joints above, 2D animation below](clips/land/comparison/Frames-084-092.webp)](clips/land/comparison/Frames-084-092.webp)
 
 </details>
 
 [Download and inspect the editable LAND clip](clips/land/) · [Five-round review record](clips/land/REVIEW-RECORD.md)
 
-93 layered SVG frames, sampled at 30 Hz, with the default outfit. Land once and hold the final pose. The art and timing are editable; no private capture files are included.
+93 layered SVG frames, sampled at 30 Hz, with the default outfit. The bracing hand has a softer inner line, and the trailing sandal rolls without shifting its toe anchor. Land once and hold the final pose. The art and timing are editable; no private capture files are included.
 
 ## LAND TO CROUCH · right-facing
 

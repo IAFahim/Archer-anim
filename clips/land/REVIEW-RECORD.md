@@ -1,16 +1,15 @@
-# Landing V11 review record
+# LAND · right-facing review record
 
-**Passed five independent reviews** for the exact right-facing, transparent one-shot. This record applies to 93 editable SVG frames (3.100 seconds), not to other angles, a loop, or a seam into another clip.
+**Five independent reviews passed** for the exact editable hand and trailing-sandal revision below. The reviewed scope is the default outfit, right-facing one-shot. This does not approve other angles, outfits, loops, or connections to other clips.
 
 | Artifact | SHA-256 |
 | --- | --- |
-| Ordered native SVG digest (concatenated hexadecimal frame digests) | `6260dcd7b9c1cf1071d835c36123c9278c977a44358944b377125b5f640c308e` |
-| Transparent GIF | `6f718e5c4746d5e093f25a839b921b4b55e537ff9cdff901d7b8cc3b248dfa64` |
-| Reassembled editable ZIP | `8199d863932998de1524eb9aa560e3be0698c37d0f82391e2de9bf07e36ad88d` |
+| Ordered native SVG digest (concatenated hexadecimal frame digests) | `9f2028d8fdd733b11739430872fca58888853c63af0cb66e40e10f3caf79f8e7` |
+| Transparent GIF | `7c3b1a31730e60de9f1fe234adae291ef57532a2644f7f084e918904acbff12c` |
+| Reassembled editable ZIP | `52a157f9de929b2b7881e6f0420035399d43440abd526b38665cce742b20b7cf` |
 
-- R1–R2: verified the fixed support through the late settle and checked motion continuity.
-- R3: independently reproduced the exact frame sequence and GIF, and compared impact, brace timing, and foot contact with the recorded skeleton.
-- R4: verified that the far sandal lifts and replants separately while the near sandal stays planted; checked hand overlap by isolating individual artwork layers.
-- R5: independently reproduced all 93 frames and the GIF and checked the far sandal and wrists against the actual source skeleton. The source moves both arms forward during the brace; the near hand occludes the far hand where their projections overlap.
+The reviewers checked the wrist and hand overlap against the recorded projected joints, the softened inner line without loss of the hand silhouette, and the six affected trailing-sandal frames against the recorded foot motion. They verified the toe anchor and the original support and timing. The source really does bring both arms forward during the brace. The GIF was regenerated from the reviewed edit and checked separately: 93 frames, 3.10 seconds, plays once and holds the final frame.
 
-The comparison tiles pair the **actual recorded 3D joint motion projected from the right** (top) with the exact 2D artwork (bottom). The capture is a skeleton, not a skinned reference render. No private source file is included.
+The comparison sheets show the original right-side projection of the recorded 3D joints above the corresponding 2D frame. The projection is not a skinned render. No private capture is included.
+
+[Previous LAND V11 review record](https://github.com/IAFahim/Archer-anim/blob/a7581607871e60c79a9af5cc0132a860e5e58e57/clips/land/REVIEW-RECORD.md)
