@@ -3,8 +3,8 @@
   "v2_zip_sha256": "07da13751ca2ae17131a68cd465286ae9ad2dec870cb4db7082562941ba72460",
   "schema_sha256": "7045d2a177f214f1a599a371a3f617ef63122d9bb8f38b782c264872c9cec331",
   "action_sha256": "0bbbb6ee671ca8c9f8e0b8348bea7932de7960148dd962674253aa3948ab6874",
-  "preview_sha256": "a6431cc1788d2ddc0f4c24d5e2762046a923eff9cbf02a648916931bd7af6987",
-  "preview_bytes": 348501,
+  "preview_sha256": "1d2bcbc0d63713c7adcfadedeb81e54d9d82cd5ec2e0ae955c4c7e84ebf68e53",
+  "preview_bytes": 348588,
   "schema_case_count": 76,
   "v2_type_acceptance_divergences": [
     "label-array",
@@ -67,5 +67,36 @@
     "triple_scale_new_outer_silhouette_px": 0,
     "triple_scale_removed_opaque_px": 0,
     "motion_evaluator": "unchanged shipped JavaScript; exact fractional playback poses rendered outside the browser"
+  },
+  "work_trouser_side_coverage": {
+    "base_commit": "12be040bb2091dc09a9b75d1e0586f77bd37a211",
+    "prior_preview_sha256": "a6431cc1788d2ddc0f4c24d5e2762046a923eff9cbf02a648916931bd7af6987",
+    "renderer": "actual Node motion matrices + librsvg/Cairo software SVG (not browser UI)",
+    "marker": "recolor only existing near-thigh skin fill; >20 max-channel difference in target local x<150 y314..358; count pixel centers at 2x for primary, native 1x for mix",
+    "primary_phases": 69,
+    "primary_marker_pixels_before": 22522,
+    "primary_marker_pixels_after": 559,
+    "primary_max_residual_pixels": 23,
+    "work_mix_rows": 162,
+    "work_mix_marker_before": 22140,
+    "work_mix_marker_after": 972,
+    "non_work_exact_rows": 324,
+    "new_skin_pixels": 0,
+    "new_outer_alpha128": 0,
+    "lost_outer_alpha128": 0,
+    "proof_file_sha256": {
+      "REPLAY.md": "180085fa8bcd25a1016f2808bdc2285d7c1f9a1ddf65721790d4b8b0af3af3e6",
+      "local-pairs.png": "062a20058ddf4740cd73f91f61ac8b126a838aa8a08ad6dd832b0b2b3fa01e5d",
+      "mixes.json": "74df4c9cd133fdb3b08f5e91ec9721b17e12e445a08b70200bb789b271bbc880",
+      "native.py": "199f456050224c51458338080e150b8ed17fd3700fb5338ddd378fa0ae2e2c0e",
+      "primary.json": "790308230987c063e2defc4b8cd0e9f29098bf5d72298ab81fd6ae38ea56f3a3",
+      "rig.json": "b57140f3ce6285eca72a0c40d0cf75eb99186b26ca60ba649c628f98694b21ed",
+      "sample.cjs": "e761b82d86e30f1fd28f65c720a8d98a371a23e40962b9ff0ba6f9eb6bb5717c",
+      "samples.json": "71beb980db86224807fb99e17182d24b2af50b33ad0baf808de3250cb663e41f",
+      "whole-pairs.png": "56a3d7f84664e1b3af607b6efecc0c30264101a3ad54104ceab3c017574ff966"
+    },
+    "motion_bytes_unchanged": true,
+    "not_complete_clip_approval": true,
+    "actual_browser_layout_not_claimed": true
   }
 }

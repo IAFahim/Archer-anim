@@ -230,7 +230,7 @@
       "option": "work",
       "bind_method": "reuse parent world affine; no independent timing or additional bone",
       "file": "wardrobe/lower-work-near-thigh.svg",
-      "native_svg_sha256": "b268f3d26abdd769c861994f42c33222bd6cdd0417a0ec4898519e72550c93e0"
+      "native_svg_sha256": "089681fc77fb5f873b90c83ce8ccb5b664155c41f70c6e85060075a149afcaec"
     },
     {
       "id": "lower-work-far-thigh",

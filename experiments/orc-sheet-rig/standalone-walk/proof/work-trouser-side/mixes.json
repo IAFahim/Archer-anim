@@ -1,0 +1,7130 @@
+[
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "mane",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "crop",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "trail",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "trail",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "trail",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "ash",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "ash",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "ash",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "none",
+      "bare",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "none",
+      "work",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "wrap"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 378,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 257,
+    "after": 10,
+    "newSkin": 0,
+    "beforeAll": 366,
+    "afterAll": 119
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 14,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 4,
+    "after": 0,
+    "newSkin": 0,
+    "beforeAll": 260,
+    "afterAll": 256
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 89,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 53,
+    "after": 2,
+    "newSkin": 0,
+    "beforeAll": 314,
+    "afterAll": 263
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 6,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 3,
+    "after": 3,
+    "newSkin": 0,
+    "beforeAll": 50,
+    "afterAll": 50
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 388,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 252,
+    "after": 12,
+    "newSkin": 0,
+    "beforeAll": 345,
+    "afterAll": 105
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "work"
+    ],
+    "scale": 1,
+    "changed": 383,
+    "newOuter": 0,
+    "lostOuter": 0,
+    "before": 251,
+    "after": 9,
+    "newSkin": 0,
+    "beforeAll": 355,
+    "afterAll": 113
+  },
+  {
+    "phase": 0.0,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 8.5,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 16.0,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 24.5,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.5,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  },
+  {
+    "phase": 31.875,
+    "style": [
+      "bald",
+      "none",
+      "vest",
+      "neutral"
+    ],
+    "scale": 1,
+    "changed": 0,
+    "newOuter": 0,
+    "lostOuter": 0
+  }
+]
