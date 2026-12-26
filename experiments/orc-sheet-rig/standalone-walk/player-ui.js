@@ -46,16 +46,26 @@ function installAction(next){
  }
 }
 
+const MAX_ACTION_JSON_BYTES=1024*1024;
+let actionSelection=0;
 actionFile.onchange=async(e)=>{
- const file=e.target.files[0];
+ const seq=++actionSelection,file=e.target.files[0];
+ const feedback=document.querySelector('#action-feedback');
  try{
-  if(!file||file.size>300000)return;
-  const next=OrcMotion.prepare(JSON.parse(await file.text()),rig);
+  if(!file)return;
+  if(file.size>MAX_ACTION_JSON_BYTES)throw new Error('Action JSON must be at most 1 MiB (1,048,576 bytes).');
+  const source=await file.text();
+  if(seq!==actionSelection)return;
+  const next=OrcMotion.prepare(JSON.parse(source),rig);
   installAction(next);
-  document.querySelector('#action-feedback').textContent='Local action loaded for preview. No file changed.';
- }catch(err){document.querySelector('#action-feedback').textContent=err instanceof SyntaxError?'This is not valid action JSON.':err.message;}
- finally{actionFile.value='';}
+  feedback.textContent='Local action loaded for preview. No file changed.';
+ }catch(err){
+  if(seq===actionSelection)feedback.textContent=err instanceof SyntaxError?'This is not valid action JSON.':err.message;
+ }finally{
+  if(seq===actionSelection)actionFile.value='';
+ }
 };
+
 const zoom=document.querySelector('#preview-zoom');
 zoom.onchange=()=>{const factor=Number(zoom.value);sv.style.width=(280*factor)+'px';sv.style.height=(412*factor)+'px';};
 function f(t){if(play){set((t-zero)*action.rate/1000);if(!action.loop&&phase>=action.n-1)pause();}requestAnimationFrame(f);}

@@ -1,0 +1,12 @@
+AssertionError [ERR_ASSERTION]: pretty2
+
+0 !== 1
+
+    at /tmp/orc-action-import-root-20261226/red-green.cjs:49:23 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

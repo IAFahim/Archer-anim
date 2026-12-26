@@ -1,0 +1,113 @@
+{
+  "results": [
+    {
+      "name": "compact",
+      "bytes": 143030,
+      "reads": 1,
+      "stateChanged": true,
+      "id": "long-action",
+      "keys": 128,
+      "feedback": "Local action loaded for preview. No file changed.",
+      "pickerCleared": true,
+      "accept": true
+    },
+    {
+      "name": "pretty2",
+      "bytes": 386985,
+      "reads": 1,
+      "stateChanged": true,
+      "id": "long-action",
+      "keys": 128,
+      "feedback": "Local action loaded for preview. No file changed.",
+      "pickerCleared": true,
+      "accept": true
+    },
+    {
+      "name": "pretty4",
+      "bytes": 606551,
+      "reads": 1,
+      "stateChanged": true,
+      "id": "long-action",
+      "keys": 128,
+      "feedback": "Local action loaded for preview. No file changed.",
+      "pickerCleared": true,
+      "accept": true
+    },
+    {
+      "name": "cap",
+      "bytes": 1048576,
+      "reads": 1,
+      "stateChanged": true,
+      "id": "long-action",
+      "keys": 128,
+      "feedback": "Local action loaded for preview. No file changed.",
+      "pickerCleared": true,
+      "accept": true
+    },
+    {
+      "name": "oversize",
+      "bytes": 1048577,
+      "reads": 0,
+      "stateChanged": false,
+      "id": "walk",
+      "keys": 32,
+      "feedback": "Action JSON must be at most 1 MiB (1,048,576 bytes).",
+      "pickerCleared": true,
+      "accept": false
+    },
+    {
+      "name": "bad-json",
+      "bytes": 1,
+      "reads": 1,
+      "stateChanged": false,
+      "id": "walk",
+      "keys": 32,
+      "feedback": "This is not valid action JSON.",
+      "pickerCleared": true,
+      "accept": false
+    },
+    {
+      "name": "schema129",
+      "bytes": 143468,
+      "reads": 1,
+      "stateChanged": false,
+      "id": "walk",
+      "keys": 32,
+      "feedback": "Invalid action $.clock.durationTicks: number out of range.",
+      "pickerCleared": true,
+      "accept": false
+    },
+    {
+      "name": "no-file",
+      "bytes": 0,
+      "reads": 0,
+      "stateChanged": false,
+      "id": "walk",
+      "keys": 32,
+      "feedback": "prior-message",
+      "pickerCleared": true,
+      "accept": false
+    },
+    {
+      "name": "key-count129",
+      "bytes": 143468,
+      "reads": 1,
+      "stateChanged": false,
+      "id": "walk",
+      "keys": 32,
+      "feedback": "Invalid action $.keys: wrong array length.",
+      "pickerCleared": true,
+      "accept": false
+    }
+  ],
+  "stale": {
+    "name": "stale-older-after-oversize",
+    "firstReads": 1,
+    "lateReads": 0,
+    "sameBeforeAfterLate": true,
+    "unchangedAfterOlder": true,
+    "feedbackPreserved": true,
+    "feedback": "Action JSON must be at most 1 MiB (1,048,576 bytes)."
+  }
+}
+{"extraAssertions":["latest valid selection wins over old result","no-file change supersedes old result","old read rejection cannot overwrite newer feedback","same-id formatted action preserves phase, clock, playing and repeat load","formatted stock 32-key action accepted"]}

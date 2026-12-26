@@ -3,8 +3,8 @@
   "v2_zip_sha256": "07da13751ca2ae17131a68cd465286ae9ad2dec870cb4db7082562941ba72460",
   "schema_sha256": "7045d2a177f214f1a599a371a3f617ef63122d9bb8f38b782c264872c9cec331",
   "action_sha256": "0bbbb6ee671ca8c9f8e0b8348bea7932de7960148dd962674253aa3948ab6874",
-  "preview_sha256": "1d2bcbc0d63713c7adcfadedeb81e54d9d82cd5ec2e0ae955c4c7e84ebf68e53",
-  "preview_bytes": 348588,
+  "preview_sha256": "8cadf85468fd6efd5954b281aebfee9420e763b0b3e486aa08b5c19a022b52d4",
+  "preview_bytes": 348873,
   "schema_case_count": 76,
   "v2_type_acceptance_divergences": [
     "label-array",
@@ -98,5 +98,32 @@
     "motion_bytes_unchanged": true,
     "not_complete_clip_approval": true,
     "actual_browser_layout_not_claimed": true
+  },
+  "action_import_file_limit": {
+    "base_commit": "72e36c99e357fd162f2a45898eb1b59529999786",
+    "prior_preview_sha256": "1d2bcbc0d63713c7adcfadedeb81e54d9d82cd5ec2e0ae955c4c7e84ebf68e53",
+    "old_silent_limit_bytes": 300000,
+    "new_action_limit_bytes": 1048576,
+    "valid_formatted_128_key_bytes": [
+      386985,
+      606551
+    ],
+    "primary_cases": 9,
+    "stale_overwrite_red_green": true,
+    "extra_assertions": 5,
+    "oversize_file_read_count": 0,
+    "actual_browser_file_picker_tested": false,
+    "renderer": "Node VM actual shipped UI and action runtime, controlled DOM/File/clock adapter",
+    "svg_cap_unchanged": true,
+    "schema_runtime_and_action_unchanged": true,
+    "proof_file_sha256": {
+      "REPLAY.md": "b51013442e2da59d91d6963456b9ca603b729d407c462fbd9726c9334f245195",
+      "extra.cjs": "b649f8961a3bae5e67d20290a1f96cd28ac44d833f2a19ca8dadec4ca99a2de5",
+      "extra.log": "86965bb835b50d86e0232361ed6700aea41c8dc5ad15b9341346cdd568426e47",
+      "green.json": "81e38f63bcae22197b212464704e288087a4a62dde300a5b73a5bf7372effca7",
+      "red-green.cjs": "d5e1351daec71551f29fce486e8285786285633d89bb0cc850f10afe934c842d",
+      "red.json": "531f162662ff5eb5e22e4e18e2592ca98e37ad7f8fb505ace809d04a7e9dcf4d",
+      "red.stderr": "1f2c98800440c8c11e0d7370fb71babe0a080b3e9036a7b5ee22195f2c310ad9"
+    }
   }
 }
